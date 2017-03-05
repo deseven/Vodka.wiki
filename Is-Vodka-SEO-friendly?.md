@@ -19,17 +19,17 @@ Requests with `index.php` are also redirected to a proper page:
 
     http://site.com/index.php/pagename -> http://site.com/pagename (301 moved permanently)
 
-## Mainpage has no duplicates
-Mainpage is not accessed through eigther `index.php`:
+## Homepage has no duplicates
+Homepage is not accessed through eigther `index.php`:
 
     http://site.com/index.php -> http://site.com/ (301 moved permanently)
 
 or it's name:
 
-    http://site.com/?mainpagename (200 OK)
-    http://site.com/index.php?mainpagename -> http://site.com/?mainpagename (301 moved permanently)
+    http://site.com/?homepagename (200 OK)
+    http://site.com/index.php?homepagename -> http://site.com/?homepagename (301 moved permanently)
 
-These are not duplicates because `<link rel="canonical" href="http://site.com/" />` is used. Also `?mainpagename` here is considered as custom GET-parameter.
+These are not duplicates because `<link rel="canonical" href="http://site.com/" />` is used. Also `?homepagename` here is considered as custom GET-parameter.
 
 ## Trailing slash redirects
 

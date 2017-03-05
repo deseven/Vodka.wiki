@@ -8,11 +8,13 @@ Thus in your `index.php` besides simple assignment:
 You may also use any conditions:
 
     $body_class = '';
-    if($page['name'] == 'second') { $body_class = ' class="'. page-second .'"'; }
+    if($page['name'] == 'second') { $body_class = ' class="page-second"'; }
     $vodka->replaceVar('{BODYCLASS}', $body_class);
 
 and putting HTML into strings:
 
     $intro_text = '';
-    if($page['name'] == 'second') { $intro_text = '<div class="intro-text"><h2>Intro</h2><p>Hi everyone!</p></div>'; }
+    if($page['name'] == 'second') { $intro_text = '<div class="intro-text"><h2>Intro</h2><p>Intro text...</p></div>'; }
     $vodka->replaceVar('{INTROTEXT}', $intro_text);
+
+Replaced vars then used into your templates.

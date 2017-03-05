@@ -1,4 +1,4 @@
-Yes! Unlike of thousands of other "programmers for programmers" CMS's Vodka serves the real purpose you need site for - **bring you visitors**! Thus Vodka is made with respect to Google's and Yandex's Webmaster Guidelines and considers most crawling, indexing and duplicating related issues. Choosing Vodka you shouldn't worry that your site might not be indexed or has thousands dublicates and thereby weak ranking.
+**Yes!** Unlike of thousands of other "programmers for programmers" CMS's Vodka serves the real purpose you need site for - **bring you visitors**! Thus Vodka is made with respect to Google's and Yandex's Webmaster Guidelines and considers most crawling, indexing and duplicating related issues. Choosing Vodka you shouldn't worry that your site might not be indexed or has thousands dublicates and thereby weak ranking.
 
 Vodka is already well configured out of the box for most cases.
 

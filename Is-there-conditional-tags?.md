@@ -17,4 +17,4 @@ and putting HTML into strings:
     if($page['name'] == 'second') { $intro_text = '<div class="intro-text"><h2>Intro</h2><p>Intro text...</p></div>'; }
     $vodka->replaceVar('{INTROTEXT}', $intro_text);
 
-Replaced vars then used into your templates.
+Replaced vars then used in your templates.

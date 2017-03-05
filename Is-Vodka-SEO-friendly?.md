@@ -59,4 +59,4 @@ Also Vodka allows you to set SEO optimized `<title>` tag (regardless of page's t
 ## Custom optimization
 With Vodka it's easy to make custom optimization like, e.g., define alternative `<h1>` tag (regardless of page's title).
 
-So your sites, done with Vodka, always take maximum possible rank in search engines. Most things programmers usually wouldn't care, are already here!
+So your sites, done with Vodka, always take maximum possible rank in search engines. Most things programmers usually wouldn't care, are already there!

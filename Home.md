@@ -1,7 +1,8 @@
 # Welcome to the vodka wiki!
 ## Documentation
-[Engine parameters](https://github.com/deseven/vodka/wiki/Engine-parameters).  
-[Engine methods](http://vodka.deseven.info/doc/class-vodka.html).  
+ - [Engine methods](http://vodka.deseven.info/doc/class-vodka.html)
+ - [Engine parameters](https://github.com/deseven/vodka/wiki/Engine-parameters)
+ - [Web server configuration](https://github.com/deseven/vodka/wiki/Web-server-configuration)
 
 ## FAQ
 1. [Is Vodka SEO friendly?](https://github.com/deseven/vodka/wiki/Is-Vodka-SEO-friendly%3F)

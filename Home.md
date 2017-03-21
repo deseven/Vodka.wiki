@@ -11,4 +11,4 @@
 
 ## Tips and tricks
  - [Different templates for different pages](https://github.com/deseven/vodka/wiki/Different-templates-for-different-pages)
- - [Is there conditional tags?](https://github.com/deseven/vodka/wiki/Is-there-conditional-tags%3F)
+ - [Are there conditional tags?](https://github.com/deseven/vodka/wiki/Are-there-conditional-tags%3F)

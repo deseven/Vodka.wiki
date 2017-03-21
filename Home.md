@@ -1,4 +1,7 @@
 # Welcome to the vodka wiki!
+## Documentation
+Class documentation is available [here](http://vodka.deseven.info/doc/class-vodka.html).
+
 ## FAQ
 1. [Is Vodka SEO friendly?](https://github.com/deseven/vodka/wiki/Is-Vodka-SEO-friendly%3F)
 

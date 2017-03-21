@@ -65,7 +65,29 @@ Each page element can have the following parameters.
 Path to page, relative to the site `root`. The only **required** page parameter.  
 
 #### `[string] name`
-Name of the page, which is used for menu generation (`{VODKA:NAME}`). If omitted, it will be populated from page filename.  
+Name of the page, which is used for menu generation (`{VODKA:NAME}`). If omitted, it will be populated from page `path`.  
 
 #### `[string] title`
-Title of the page, which is used for menu and page generation (`{VODKA:TITLE}`). If omitted, it will be populated from page name.  
+Title of the page, which is used for menu and page generation (`{VODKA:TITLE}`). If omitted, it will be populated from page `name`.  
+
+#### `[string] description`
+Meta description. Used to populate `{VODKA:DESCRIPTION}` template variable.  
+
+#### `[string] keywords`
+Meta keywords. Used to populate `{VODKA:KEYWORDS}` template variable.  
+
+#### `[array] custom`
+An array with variables and values, used to replace something inside page.
+Example:
+```
+"custom" => [
+	"VAR1"  => 'value1',
+	"VAR2"  => 'value2'
+]
+```
+
+#### `[bool] visible`
+Menu visibility flag. You can set it to false for special pages, such as "not found" page. Defaults to `true`.
+
+## aliases
+This section defines pages aliases as a named array (`'alias_name' => 'page_name'`). You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  

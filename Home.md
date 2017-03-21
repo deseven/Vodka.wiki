@@ -1,4 +1,3 @@
-# Welcome to the vodka wiki!
 ## Documentation
  - [Engine methods](http://vodka.deseven.info/doc/class-vodka.html)
  - [Engine parameters](https://github.com/deseven/vodka/wiki/Engine-parameters)

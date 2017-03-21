@@ -9,7 +9,7 @@ $params["system"] = array(
 );
 ```
 
-Continue by defining your template (if you don't have it you can grab demo template [here](https://github.com/deseven/vodka/tree/master/demo/tpl/demo) or learn [how to make one](creating_templates)):
+Continue by defining your template (if you don't have it you can grab demo template [here](https://github.com/deseven/vodka/tree/master/demo/tpl/demo) or learn [how to make one](https://github.com/deseven/vodka/wiki/Creating-templates)):
 ```php
 $params["templates"] = array(
 	"myCoolTemplate" => "tpl/myCoolTemplate"

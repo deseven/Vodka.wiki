@@ -8,7 +8,7 @@
 **A:** Not much, check the [demo](http://vodka.deseven.info) or the [dev version](http://dev.vodka.deseven.info/) with various tests. I'll add more functionality in case I (or someone else) will need it.
 
 **Q:** How to use it?  
-**A:** Check the [getting started guide](). Then check the demo source files. Everything is pretty self-explanatory.
+**A:** Check the [getting started guide](https://github.com/deseven/vodka/wiki/Getting-started). Then check the demo source files. Everything is pretty self-explanatory.
 
 **Q:** What name is that?  
 **A:** Just imagine how cool it is to have a website which is based on vodka!

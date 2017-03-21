@@ -1,4 +1,4 @@
-Vodka doesn't have traditional conditional tags. It's approach is to simulate conditional tags via usage of [`replaceVar()` method](http://vodka.deseven.info/doc/class-vodka.html#_replaceVar) and custom PHP logic.
+Vodka doesn't have traditional conditional tags. It's approach is to simulate conditional tags via usage of [replaceVar() method](http://vodka.deseven.info/doc/class-vodka.html#_replaceVar) and custom PHP logic.
 
 Thus in your `index.php` besides simple assignment:
 

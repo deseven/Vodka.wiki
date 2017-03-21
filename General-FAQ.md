@@ -1,5 +1,5 @@
 **Q:** What is it for?  
-**A:** For small promo-sites, homepages, etc... I personally use it when there is no point to install something bigger.
+**A:** For small promo-sites, homepages, etc... I personally use it when there is no point to install something huge and feature-rich.
 
 **Q:** There are tons of php-engines, why are you making another one?  
 **A:** I like to do it my way.

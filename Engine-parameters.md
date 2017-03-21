@@ -79,7 +79,7 @@ Meta keywords. Used to populate `{VODKA:KEYWORDS}` template variable.
 #### `[array] custom`
 An array with variables and values, used to replace something inside page.
 Example:
-```
+```php
 "custom" => [
 	"VAR1"  => 'value1',
 	"VAR2"  => 'value2'

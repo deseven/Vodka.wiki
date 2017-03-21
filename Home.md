@@ -2,6 +2,7 @@
  - [Getting started](https://github.com/deseven/vodka/wiki/Getting-started)
  - [Engine methods](http://vodka.deseven.info/doc/class-vodka.html)
  - [Engine parameters](https://github.com/deseven/vodka/wiki/Engine-parameters)
+ - [Creating templates](https://github.com/deseven/vodka/wiki/Creating-templates)
  - [Web server configuration](https://github.com/deseven/vodka/wiki/Web-server-configuration)
 
 ## FAQ

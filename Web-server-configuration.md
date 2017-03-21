@@ -1,3 +1,5 @@
+Feel free to [create an issue](https://github.com/deseven/vodka/issues/new?labels=question) if you need help with web server configuration.
+
 ### apache
 Use `.htaccess` files from the demo.  
 

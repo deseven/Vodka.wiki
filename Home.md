@@ -6,9 +6,9 @@
  - [Web server configuration](https://github.com/deseven/vodka/wiki/Web-server-configuration)
 
 ## FAQ
-1. [General FAQ](https://github.com/deseven/vodka/wiki/General-FAQ)
-2. [Is Vodka SEO friendly?](https://github.com/deseven/vodka/wiki/Is-Vodka-SEO-friendly%3F)
+ - [General FAQ](https://github.com/deseven/vodka/wiki/General-FAQ)
+ - [Is Vodka SEO friendly?](https://github.com/deseven/vodka/wiki/Is-Vodka-SEO-friendly%3F)
 
 ## Tips and tricks
-1. [Different templates for different pages](https://github.com/deseven/vodka/wiki/Different-templates-for-different-pages)
-2. [Is there conditional tags?](https://github.com/deseven/vodka/wiki/Is-there-conditional-tags%3F)
+ - [Different templates for different pages](https://github.com/deseven/vodka/wiki/Different-templates-for-different-pages)
+ - [Is there conditional tags?](https://github.com/deseven/vodka/wiki/Is-there-conditional-tags%3F)

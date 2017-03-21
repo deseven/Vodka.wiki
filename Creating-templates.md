@@ -11,3 +11,5 @@ Template can contain the following variables:
  - `{VODKA:TEMPLATE}` for template path (if needed)
 
 All variables can be used once or many times, you can also add your own variables and replace them dynamically using [replaceVar() method](http://vodka.deseven.info/doc/class-vodka.html#_replaceVar) or [custom page parameter](https://github.com/deseven/vodka/wiki/Engine-parameters#pages).
+
+To get an idea how your `template.html` should look like, check out [demo template](https://github.com/deseven/vodka/blob/master/demo/tpl/demo/template.html).

@@ -90,4 +90,4 @@ Example:
 Menu visibility flag. You can set it to false for special pages, such as "not found" page. Defaults to `true`.
 
 ## aliases
-This section defines pages aliases as a named array (`'alias_name' => 'page_name'`). You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  
+This named array (`'alias_name' => 'page_name'`) defines aliases for pages. You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  

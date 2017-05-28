@@ -1,4 +1,4 @@
-When you initialize vodka you have to provide it with an array of parameters. Parameters array consists of 5 subarrays:
+When you initialize vodka you have to provide an array of parameters. It consists of 5 subarrays:
  - `system`
  - `templates`
  - `menu`

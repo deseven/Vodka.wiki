@@ -1,4 +1,4 @@
-When you initialize vodka you have to provide an array of parameters. It consists of 5 subarrays:
+When you initialize vodka you have to provide it with [`$params`](http://vodka.deseven.info/doc/class-vodka.html#___construct) array. This array itself consists of 5 subarrays:
  - `system`
  - `templates`
  - `menu`
@@ -6,7 +6,7 @@ When you initialize vodka you have to provide an array of parameters. It consist
  - `aliases`
 
 ## system
-This array consists of various engine settings.
+This associative array consists of various engine settings.
 
 #### `[string] base_url`
 Base url of your site with trailing slash at the end, the only **required** parameter in system section.  
@@ -33,14 +33,14 @@ Name of the "not found" page. The page must be defined in **pages** section. Tha
 Absolute or relative path. If defined, vodka will try to populate pages automatically from this directory.  
 
 ## templates
-This array defines templates and their location.
+This associative array defines templates and their location.
 
 #### `[string] $template_name`
 Relative to the site `root` path to `$template_name`. You can define as many templates as you want.  
 E.g. `'tpl1' => 'templates/tpl1'`.  
 
 ## menu
-This array defines site menu. This is completely optional, your site may not have a menu at all.  
+This associative array defines site menu. This is completely optional, your site may not have a menu at all.  
 
 #### `[string] html`
 HTML code of the menu item. Variables that can be used here:
@@ -58,7 +58,7 @@ Here you can specify a css class for current (selected) page. This will go direc
 Same as `selected_class`, but will be applied to the first and the last menu items, respectively.  
 
 ## pages
-This array defines site pages as an unnamed array. It is required if `auto_pages` are disabled.  
+This array defines site pages. It is required if `auto_pages` param is disabled.  
 Each page element can have the following parameters.  
 
 #### `[string] path`
@@ -77,7 +77,7 @@ Meta description. Used to populate `{VODKA:DESCRIPTION}` template variable.
 Meta keywords. Used to populate `{VODKA:KEYWORDS}` template variable.  
 
 #### `[array] custom`
-An array with variables and values, used to replace something inside page.
+An associative array with variables and values, used to replace something inside page.
 Example:
 ```php
 "custom" => [
@@ -90,4 +90,4 @@ Example:
 Menu visibility flag. You can set it to false for special pages, such as "not found" page. Defaults to `true`.
 
 ## aliases
-This named array (`'alias_name' => 'page_name'`) defines aliases for pages. You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  
+This associative array (`'alias_name' => 'page_name'`) defines aliases for pages. You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  

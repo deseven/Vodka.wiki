@@ -6,7 +6,7 @@ When you initialize vodka you have to provide an array of parameters. It consist
  - `aliases`
 
 ## system
-This section consists of various engine settings.
+This array consists of various engine settings.
 
 #### `[string] base_url`
 Base url of your site with trailing slash at the end, the only **required** parameter in system section.  
@@ -33,14 +33,14 @@ Name of the "not found" page. The page must be defined in **pages** section. Tha
 Absolute or relative path. If defined, vodka will try to populate pages automatically from this directory.  
 
 ## templates
-This section defines templates and their location.
+This array defines templates and their location.
 
 #### `[string] $template_name`
 Relative to the site `root` path to `$template_name`. You can define as many templates as you want.  
 E.g. `'tpl1' => 'templates/tpl1'`.  
 
 ## menu
-This section defines site menu. This is completely optional, your site may not have a menu at all.  
+This array defines site menu. This is completely optional, your site may not have a menu at all.  
 
 #### `[string] html`
 HTML code of the menu item. Variables that can be used here:
@@ -58,7 +58,7 @@ Here you can specify a css class for current (selected) page. This will go direc
 Same as `selected_class`, but will be applied to the first and the last menu items, respectively.  
 
 ## pages
-This section defines site pages as an unnamed array. It is required if `auto_pages` are disabled.  
+This array defines site pages as an unnamed array. It is required if `auto_pages` are disabled.  
 Each page element can have the following parameters.  
 
 #### `[string] path`

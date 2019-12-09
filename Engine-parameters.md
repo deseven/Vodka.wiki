@@ -5,7 +5,7 @@ When you initialize vodka you have to provide it with [`$params`](http://vodka.d
  - `pages`
  - `aliases`
 
-You can check [demo config file](https://github.com/deseven/vodka/blob/master/demo/config.php) to see how it works.
+You can check [demo config file](https://github.com/deseven/vodka-demo/blob/master/config.php) to see how it works.
 
 ## system
 This associative array consists of various engine settings.

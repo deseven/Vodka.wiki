@@ -1,7 +1,7 @@
 Set different templates for different pages possible through adding condition to `$vodka->loadTemplate("demo");` in `index.php`:
-https://github.com/deseven/vodka/blob/master/demo/index.php#L8
+https://github.com/deseven-demo/vodka/blob/master/index.php#L8
 
-As an example it may be done via using `switch` like in an example https://github.com/deseven/vodka/blob/master/demo/index.php#L22:
+As an example it may be done via using `switch` like in an example https://github.com/deseven/vodka-demo/blob/master/index.php#L22:
 ```php
 $page = $vodka->getCurrentPage();
 switch ($page["name"]) {

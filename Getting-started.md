@@ -1,5 +1,4 @@
-First of all, grab the latest [vodka.class.php](https://github.com/deseven/vodka/blob/master/vodka.class.php) and put it in your site root directory.
-Then create an empty index.php right next to it, we'll build our site inside.
+First of all, download [the latest vodka release](https://github.com/deseven/vodka/releases/latest) and put it in your site root directory or one above it if you plan to have many vodka-powered websites. Alternatively just clone the master branch, i try to keep it stable anyway. Then create an empty index.php, this would be our main file.
 
 Start with some basic engine parameters (don't forget to replace `base_url` with your real site url):
 ```php
@@ -9,7 +8,7 @@ $params["system"] = array(
 );
 ```
 
-Continue by defining your template (if you don't have it you can grab demo template [here](https://github.com/deseven/vodka/tree/master/demo/tpl/demo) or learn [how to make one](https://github.com/deseven/vodka/wiki/Creating-templates)):
+Continue by defining your template (if you don't have it you can grab demo template [here](https://github.com/deseven/vodka-demo/tree/master/tpl/demo) or learn [how to make one](https://github.com/deseven/vodka/wiki/Creating-templates)):
 ```php
 $params["templates"] = array(
 	"myCoolTemplate" => "tpl/myCoolTemplate"
@@ -26,7 +25,7 @@ $params["menu"] = array(
 
 The next step is to include the class file and to initialize vodka:
 ```php
-require "vodka.class.php";
+require "../vodka.class.php"; // change it accordingly
 $vodka = new vodka($params);
 ```
 
@@ -40,6 +39,6 @@ $vodka->buildCurrentPage();
 
 That's it!
 
-Check the [demo sources](https://github.com/deseven/vodka/tree/master/demo) and [other documentation pieces](https://github.com/deseven/vodka/wiki) to get some advanced usage examples.
+Check the [demo sources](https://github.com/deseven/vodka-demo/tree/master) and [other documentation pieces](https://github.com/deseven/vodka/wiki) to get some advanced usage examples.
 
 Have fun with vodka! :)

@@ -91,5 +91,8 @@ Example:
 #### `[bool] visible`
 Menu visibility flag. You can set it to false for special pages, such as "not found" page. Defaults to `true`.
 
+#### `[bool] isAJAX`
+This flag will mark this page for AJAX loading (output will contain page content only). **This feature is highly experimental and will likely change in the future.**
+
 ## aliases
 This associative array (`'alias_name' => 'page_name'`) defines aliases for pages. You can use it to create as many aliases as you want, but keep in mind that alises have a higher priority than page names.  

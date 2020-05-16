@@ -5,7 +5,7 @@
 **A:** I like to do it my way.
 
 **Q:** What can it do?  
-**A:** Not much, check the [demo](http://vodka.deseven.info) or the [dev version](http://dev.vodka.deseven.info/) with various tests. I'll add more functionality in case I (or someone else) will need it.
+**A:** Not much, check the [demo](http://vodka.d7.wtf) or the [dev version](http://vodka-dev.d7.wtf/) with various tests. I'll add more functionality in case I (or someone else) will need it.
 
 **Q:** How to use it?  
 **A:** Check out the [getting started guide](https://github.com/deseven/vodka/wiki/Getting-started). Then check [demo source files](https://github.com/deseven/vodka-demo/tree/master). Everything is pretty self-explanatory, but there is also [a documentation](https://github.com/deseven/vodka/wiki).
@@ -14,6 +14,6 @@
 **A:** Just imagine how cool it is to have a website which is based on vodka!
 
 **Q:** I have a suggestion or a bug report.  
-**A:** Feel free to [create an issue](https://github.com/deseven/vodka/issues/new) on the github or to [contact me](https://deseven.info/contact) directly.
+**A:** Feel free to [create an issue](https://github.com/deseven/vodka/issues/new) on the github or to [contact me](https://d7.wtf/contact) directly.
 
 Hope you'll have fun with vodka :)

@@ -17,7 +17,7 @@ Base url of your site with trailing slash at the end, the only **required** para
 Root directory of your site, can be absolute or relative. Defaults to `realpath(dirname(__FILE__))`.  
 
 #### `[bool] show_errors`
-Controls error output, keep in mind that setting it to false will also suppress php errors and warnings. Defaults to `false`.  
+Controls error output. Note that all errors will be logged regardless. Defaults to `false` and should stay `false` in production.  
 
 #### `[bool] forbid_scriptname`
 Setting this to `true` will redirect user if script name has been found in url. Defaults to `true`.  
